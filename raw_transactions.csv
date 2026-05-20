@@ -1,0 +1,501 @@
+transaction_timestamp,customer_name,customer_city,customer_state,customer_segment,product_sku,quantity
+2026-03-11 15:34:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,1
+2026-02-19 17:05:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-01-06 19:08:00,Bob Smith,San Francisco,CA,Corporate,PROD003,2
+2026-04-06 21:20:00,George Clark,Seattle,WA,Corporate,PROD003,1
+2026-02-10 19:37:00,Charlie Brown,Chicago,IL,Retail,PROD004,1
+2026-03-16 10:33:00,George Clark,Seattle,WA,Corporate,PROD002,2
+2026-03-24 13:35:00,Evan Wright,Austin,TX,Retail,PROD001,1
+2026-02-21 12:35:00,Evan Wright,Austin,TX,Retail,PROD006,1
+2026-02-24 18:28:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,2
+2026-02-20 21:49:00,Alice Johnson,New York,NY,Retail,PROD001,1
+2026-02-04 11:31:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-04-12 18:06:00,Charlie Brown,Chicago,IL,Retail,PROD004,1
+2026-02-17 09:51:00,Alice Johnson,New York,NY,Retail,PROD002,2
+2026-03-10 11:31:00,Bob Smith,San Francisco,CA,Corporate,PROD003,1
+2026-05-16 11:13:00,Evan Wright,Austin,TX,Retail,PROD005,3
+2026-02-25 19:21:00,Bob Smith,San Francisco,CA,Corporate,PROD002,1
+2026-03-18 12:40:00,George Clark,Seattle,WA,Corporate,PROD007,1
+2026-01-30 19:07:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-01-19 09:36:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,2
+2026-03-28 14:23:00,Evan Wright,Austin,TX,Retail,PROD004,2
+2026-03-01 20:10:00,Evan Wright,Austin,TX,Retail,PROD007,1
+2026-02-08 10:14:00,Charlie Brown,Chicago,IL,Retail,PROD006,1
+2026-01-23 14:47:00,Evan Wright,Austin,TX,Retail,PROD002,2
+2026-03-17 14:38:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-03-01 21:25:00,Alice Johnson,New York,NY,Retail,PROD007,1
+2026-05-09 18:14:00,Evan Wright,Austin,TX,Retail,PROD005,5
+2026-02-09 18:20:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-01-31 19:12:00,Fiona Gallagher,Boston,MA,Retail,PROD006,1
+2026-02-24 11:39:00,Evan Wright,Austin,TX,Retail,PROD005,2
+2026-03-22 14:03:00,Charlie Brown,Chicago,IL,Retail,PROD001,2
+2026-03-09 13:14:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,2
+2026-03-17 13:21:00,Charlie Brown,Chicago,IL,Retail,PROD006,1
+2026-01-30 14:36:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,2
+2026-05-08 12:20:00,Fiona Gallagher,Boston,MA,Retail,PROD004,2
+2026-03-18 18:08:00,Charlie Brown,Chicago,IL,Retail,PROD007,1
+2026-03-31 20:42:00,Fiona Gallagher,Boston,MA,Retail,PROD007,2
+2026-04-06 17:38:00,Evan Wright,Austin,TX,Retail,PROD006,1
+2026-04-02 09:18:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,2
+2026-03-26 17:53:00,Bob Smith,San Francisco,CA,Corporate,PROD003,5
+2026-03-15 21:25:00,Diana Prince,Los Angeles,CA,Corporate,PROD003,1
+2026-04-01 14:20:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,1
+2026-04-14 11:19:00,Alice Johnson,New York,NY,Retail,PROD005,1
+2026-04-14 15:21:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-04-11 10:27:00,George Clark,Seattle,WA,Corporate,PROD002,1
+2026-02-11 12:28:00,Bob Smith,San Francisco,CA,Corporate,PROD006,2
+2026-03-29 20:47:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-02-27 21:37:00,Fiona Gallagher,Boston,MA,Retail,PROD002,1
+2026-02-14 16:23:00,Evan Wright,Austin,TX,Retail,PROD005,2
+2026-04-18 20:11:00,Fiona Gallagher,Boston,MA,Retail,PROD001,1
+2026-05-07 09:37:00,George Clark,Seattle,WA,Corporate,PROD003,1
+2026-02-08 18:19:00,Bob Smith,San Francisco,CA,Corporate,PROD001,2
+2026-03-29 13:25:00,Diana Prince,Los Angeles,CA,Corporate,PROD004,1
+2026-01-04 13:09:00,George Clark,Seattle,WA,Corporate,PROD004,1
+2026-01-27 13:47:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-04-11 21:35:00,Bob Smith,San Francisco,CA,Corporate,PROD006,1
+2026-04-05 17:55:00,Alice Johnson,New York,NY,Retail,PROD001,1
+2026-03-04 21:55:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-02-05 12:00:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-02-23 12:21:00,George Clark,Seattle,WA,Corporate,PROD002,2
+2026-01-28 14:01:00,Fiona Gallagher,Boston,MA,Retail,PROD006,2
+2026-03-12 12:54:00,Bob Smith,San Francisco,CA,Corporate,PROD003,3
+2026-01-06 17:53:00,Evan Wright,Austin,TX,Retail,PROD003,2
+2026-05-13 19:03:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-04-07 10:18:00,George Clark,Seattle,WA,Corporate,PROD003,2
+2026-05-06 13:16:00,George Clark,Seattle,WA,Corporate,PROD004,1
+2026-03-23 10:21:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-03-29 11:27:00,George Clark,Seattle,WA,Corporate,PROD007,1
+2026-01-04 20:41:00,Charlie Brown,Chicago,IL,Retail,PROD004,1
+2026-03-25 11:00:00,Alice Johnson,New York,NY,Retail,PROD004,1
+2026-04-09 18:39:00,Alice Johnson,New York,NY,Retail,PROD003,2
+2026-04-29 13:41:00,Fiona Gallagher,Boston,MA,Retail,PROD003,3
+2026-01-19 13:34:00,Alice Johnson,New York,NY,Retail,PROD006,1
+2026-04-10 18:41:00,Alice Johnson,New York,NY,Retail,PROD006,2
+2026-02-24 13:14:00,Diana Prince,Los Angeles,CA,Corporate,PROD003,1
+2026-01-02 10:06:00,Alice Johnson,New York,NY,Retail,PROD003,1
+2026-03-09 19:59:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-03-19 16:54:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,1
+2026-02-08 17:25:00,Fiona Gallagher,Boston,MA,Retail,PROD007,3
+2026-01-19 20:26:00,Evan Wright,Austin,TX,Retail,PROD001,1
+2026-04-23 14:33:00,Evan Wright,Austin,TX,Retail,PROD001,1
+2026-02-28 14:36:00,Fiona Gallagher,Boston,MA,Retail,PROD006,1
+2026-02-19 14:13:00,George Clark,Seattle,WA,Corporate,PROD002,1
+2026-03-29 12:52:00,George Clark,Seattle,WA,Corporate,PROD002,1
+2026-03-25 16:56:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-01-23 15:47:00,Fiona Gallagher,Boston,MA,Retail,PROD001,1
+2026-01-30 13:07:00,Alice Johnson,New York,NY,Retail,PROD003,1
+2026-04-17 19:40:00,Alice Johnson,New York,NY,Retail,PROD004,1
+2026-02-11 17:46:00,Alice Johnson,New York,NY,Retail,PROD003,1
+2026-02-26 10:59:00,Fiona Gallagher,Boston,MA,Retail,PROD006,1
+2026-01-09 12:05:00,Fiona Gallagher,Boston,MA,Retail,PROD002,1
+2026-01-02 21:18:00,Alice Johnson,New York,NY,Retail,PROD001,1
+2026-01-05 12:16:00,Evan Wright,Austin,TX,Retail,PROD005,1
+2026-04-30 11:15:00,Evan Wright,Austin,TX,Retail,PROD001,1
+2026-05-13 15:25:00,George Clark,Seattle,WA,Corporate,PROD002,2
+2026-04-30 11:17:00,Alice Johnson,New York,NY,Retail,PROD007,2
+2026-04-23 15:34:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-02-19 21:48:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-02-09 17:26:00,Evan Wright,Austin,TX,Retail,PROD002,1
+2026-05-11 20:09:00,Alice Johnson,New York,NY,Retail,PROD006,1
+2026-03-02 19:51:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-01-14 15:16:00,George Clark,Seattle,WA,Corporate,PROD003,1
+2026-01-17 20:38:00,Charlie Brown,Chicago,IL,Retail,PROD007,1
+2026-03-05 18:46:00,Bob Smith,San Francisco,CA,Corporate,PROD007,1
+2026-01-31 17:52:00,Bob Smith,San Francisco,CA,Corporate,PROD005,1
+2026-03-03 14:25:00,Evan Wright,Austin,TX,Retail,PROD002,1
+2026-02-16 12:21:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-02-07 16:29:00,Evan Wright,Austin,TX,Retail,PROD007,2
+2026-02-14 16:04:00,Alice Johnson,New York,NY,Retail,PROD004,1
+2026-01-21 11:22:00,Fiona Gallagher,Boston,MA,Retail,PROD006,3
+2026-03-15 17:15:00,Fiona Gallagher,Boston,MA,Retail,PROD007,2
+2026-02-20 11:36:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,2
+2026-05-02 14:00:00,Diana Prince,Los Angeles,CA,Corporate,PROD003,1
+2026-02-19 09:18:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-03-22 12:59:00,Alice Johnson,New York,NY,Retail,PROD007,1
+2026-04-22 15:57:00,Alice Johnson,New York,NY,Retail,PROD005,1
+2026-05-03 14:35:00,Charlie Brown,Chicago,IL,Retail,PROD001,1
+2026-02-13 14:04:00,Fiona Gallagher,Boston,MA,Retail,PROD001,1
+2026-01-17 14:10:00,Diana Prince,Los Angeles,CA,Corporate,PROD003,1
+2026-01-03 12:55:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-03-07 14:29:00,Bob Smith,San Francisco,CA,Corporate,PROD004,1
+2026-03-29 21:27:00,Bob Smith,San Francisco,CA,Corporate,PROD006,2
+2026-01-05 16:47:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-03-14 11:15:00,George Clark,Seattle,WA,Corporate,PROD002,1
+2026-01-11 20:12:00,Evan Wright,Austin,TX,Retail,PROD004,2
+2026-03-07 09:16:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-02-15 12:56:00,Evan Wright,Austin,TX,Retail,PROD001,2
+2026-04-28 14:24:00,Charlie Brown,Chicago,IL,Retail,PROD002,5
+2026-01-02 16:29:00,Alice Johnson,New York,NY,Retail,PROD007,2
+2026-04-24 16:48:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-03-26 10:46:00,Alice Johnson,New York,NY,Retail,PROD005,1
+2026-05-09 10:03:00,Evan Wright,Austin,TX,Retail,PROD006,1
+2026-02-26 21:39:00,Evan Wright,Austin,TX,Retail,PROD007,1
+2026-01-31 15:47:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-03-07 17:17:00,Fiona Gallagher,Boston,MA,Retail,PROD007,1
+2026-02-25 09:38:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-02-01 20:04:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-02-06 21:13:00,Fiona Gallagher,Boston,MA,Retail,PROD002,1
+2026-02-07 09:05:00,Bob Smith,San Francisco,CA,Corporate,PROD004,2
+2026-05-05 13:45:00,Charlie Brown,Chicago,IL,Retail,PROD001,2
+2026-02-19 14:54:00,Evan Wright,Austin,TX,Retail,PROD001,1
+2026-04-16 16:48:00,George Clark,Seattle,WA,Corporate,PROD004,5
+2026-03-06 10:13:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-01-22 15:16:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-03-14 18:33:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-02-01 13:59:00,Diana Prince,Los Angeles,CA,Corporate,PROD004,1
+2026-01-27 18:20:00,George Clark,Seattle,WA,Corporate,PROD007,2
+2026-04-02 12:26:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-01-24 13:07:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-04-21 16:42:00,Evan Wright,Austin,TX,Retail,PROD005,1
+2026-01-08 14:59:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,2
+2026-02-10 13:49:00,Fiona Gallagher,Boston,MA,Retail,PROD001,5
+2026-01-30 10:09:00,Evan Wright,Austin,TX,Retail,PROD006,1
+2026-03-18 11:56:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-03-02 12:41:00,Alice Johnson,New York,NY,Retail,PROD005,1
+2026-03-16 10:28:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-01-17 17:27:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-01-06 18:17:00,Bob Smith,San Francisco,CA,Corporate,PROD006,1
+2026-03-29 13:49:00,Bob Smith,San Francisco,CA,Corporate,PROD003,2
+2026-05-07 11:08:00,Charlie Brown,Chicago,IL,Retail,PROD004,2
+2026-04-22 16:49:00,George Clark,Seattle,WA,Corporate,PROD003,2
+2026-04-09 20:29:00,Charlie Brown,Chicago,IL,Retail,PROD004,2
+2026-01-06 16:06:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,1
+2026-04-04 21:11:00,George Clark,Seattle,WA,Corporate,PROD003,1
+2026-03-24 19:16:00,Bob Smith,San Francisco,CA,Corporate,PROD005,2
+2026-05-08 16:53:00,Alice Johnson,New York,NY,Retail,PROD001,1
+2026-03-05 14:11:00,Bob Smith,San Francisco,CA,Corporate,PROD006,2
+2026-03-15 16:42:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,2
+2026-02-05 13:17:00,Evan Wright,Austin,TX,Retail,PROD005,3
+2026-03-30 16:21:00,Alice Johnson,New York,NY,Retail,PROD001,5
+2026-03-23 14:26:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-04-07 18:24:00,Alice Johnson,New York,NY,Retail,PROD006,1
+2026-03-14 10:23:00,Alice Johnson,New York,NY,Retail,PROD003,1
+2026-03-22 11:53:00,Evan Wright,Austin,TX,Retail,PROD006,1
+2026-05-02 20:54:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-03-29 21:05:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-04-08 17:16:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,1
+2026-03-25 17:26:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-01-03 19:24:00,Evan Wright,Austin,TX,Retail,PROD007,3
+2026-02-22 14:07:00,Fiona Gallagher,Boston,MA,Retail,PROD006,2
+2026-04-17 19:24:00,Alice Johnson,New York,NY,Retail,PROD004,3
+2026-01-19 12:06:00,Bob Smith,San Francisco,CA,Corporate,PROD005,2
+2026-03-02 09:24:00,George Clark,Seattle,WA,Corporate,PROD003,3
+2026-02-05 15:13:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-04-22 10:32:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-02-12 18:39:00,Bob Smith,San Francisco,CA,Corporate,PROD002,2
+2026-01-24 13:23:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-05-02 21:46:00,Fiona Gallagher,Boston,MA,Retail,PROD006,1
+2026-02-09 12:42:00,Diana Prince,Los Angeles,CA,Corporate,PROD003,2
+2026-01-02 20:30:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-03-23 14:56:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,1
+2026-03-05 19:52:00,Alice Johnson,New York,NY,Retail,PROD006,1
+2026-04-26 12:19:00,George Clark,Seattle,WA,Corporate,PROD001,2
+2026-02-16 10:03:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,2
+2026-01-13 16:43:00,Evan Wright,Austin,TX,Retail,PROD003,1
+2026-01-18 18:00:00,Evan Wright,Austin,TX,Retail,PROD003,1
+2026-02-18 15:52:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-01-03 10:08:00,George Clark,Seattle,WA,Corporate,PROD006,2
+2026-02-21 15:48:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-04-09 17:47:00,Fiona Gallagher,Boston,MA,Retail,PROD007,1
+2026-03-24 17:08:00,Alice Johnson,New York,NY,Retail,PROD005,1
+2026-02-04 12:20:00,Charlie Brown,Chicago,IL,Retail,PROD004,1
+2026-05-03 17:38:00,Alice Johnson,New York,NY,Retail,PROD007,1
+2026-03-26 21:06:00,Evan Wright,Austin,TX,Retail,PROD003,1
+2026-04-26 12:31:00,Evan Wright,Austin,TX,Retail,PROD001,2
+2026-03-21 14:01:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,1
+2026-01-10 09:43:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-02-25 11:12:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-02-21 13:32:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-05-07 09:49:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-04-05 09:52:00,Fiona Gallagher,Boston,MA,Retail,PROD007,3
+2026-01-23 16:28:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-02-03 11:59:00,George Clark,Seattle,WA,Corporate,PROD002,1
+2026-02-01 14:55:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-01-15 20:38:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-03-17 14:26:00,Alice Johnson,New York,NY,Retail,PROD004,2
+2026-03-28 12:47:00,Evan Wright,Austin,TX,Retail,PROD007,1
+2026-01-06 20:24:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-01-14 20:33:00,Bob Smith,San Francisco,CA,Corporate,PROD003,1
+2026-01-25 11:50:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-04-13 19:57:00,George Clark,Seattle,WA,Corporate,PROD001,2
+2026-01-08 10:47:00,Bob Smith,San Francisco,CA,Corporate,PROD006,1
+2026-03-26 17:00:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-04-27 17:56:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-01-05 21:26:00,Charlie Brown,Chicago,IL,Retail,PROD007,1
+2026-04-12 21:30:00,George Clark,Seattle,WA,Corporate,PROD006,5
+2026-02-04 09:31:00,Alice Johnson,New York,NY,Retail,PROD006,1
+2026-02-24 13:00:00,Alice Johnson,New York,NY,Retail,PROD006,2
+2026-04-02 20:09:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,2
+2026-01-23 21:09:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-02-24 10:25:00,Charlie Brown,Chicago,IL,Retail,PROD007,1
+2026-04-19 16:08:00,Bob Smith,San Francisco,CA,Corporate,PROD002,1
+2026-04-12 16:37:00,Alice Johnson,New York,NY,Retail,PROD004,1
+2026-01-06 17:04:00,Bob Smith,San Francisco,CA,Corporate,PROD007,2
+2026-03-29 11:33:00,Bob Smith,San Francisco,CA,Corporate,PROD001,2
+2026-05-02 13:25:00,Bob Smith,San Francisco,CA,Corporate,PROD007,2
+2026-01-28 11:42:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,2
+2026-01-20 21:40:00,Bob Smith,San Francisco,CA,Corporate,PROD007,2
+2026-05-07 19:52:00,Fiona Gallagher,Boston,MA,Retail,PROD007,2
+2026-05-05 11:19:00,George Clark,Seattle,WA,Corporate,PROD004,2
+2026-01-27 18:28:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-03-29 15:47:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-04-21 13:21:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-02-03 10:31:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-02-23 09:42:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-03-01 19:01:00,Evan Wright,Austin,TX,Retail,PROD002,1
+2026-02-01 17:39:00,George Clark,Seattle,WA,Corporate,PROD002,2
+2026-02-01 13:28:00,Fiona Gallagher,Boston,MA,Retail,PROD002,1
+2026-05-02 18:35:00,Alice Johnson,New York,NY,Retail,PROD001,1
+2026-01-21 11:23:00,Charlie Brown,Chicago,IL,Retail,PROD006,3
+2026-02-17 10:18:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-01-14 11:38:00,Alice Johnson,New York,NY,Retail,PROD005,3
+2026-05-01 17:39:00,George Clark,Seattle,WA,Corporate,PROD005,1
+2026-05-03 16:06:00,Bob Smith,San Francisco,CA,Corporate,PROD006,1
+2026-04-03 11:19:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,1
+2026-05-06 18:51:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,1
+2026-01-25 20:26:00,Alice Johnson,New York,NY,Retail,PROD005,1
+2026-01-28 11:42:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-01-14 20:47:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,1
+2026-01-05 16:24:00,Charlie Brown,Chicago,IL,Retail,PROD004,1
+2026-01-19 18:27:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-04-05 21:37:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-04-01 20:08:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-03-30 21:48:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-02-01 15:19:00,Evan Wright,Austin,TX,Retail,PROD001,1
+2026-04-06 19:19:00,Fiona Gallagher,Boston,MA,Retail,PROD003,2
+2026-03-10 11:43:00,Charlie Brown,Chicago,IL,Retail,PROD007,2
+2026-03-15 12:03:00,Bob Smith,San Francisco,CA,Corporate,PROD003,1
+2026-03-11 09:24:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-03-23 12:15:00,Alice Johnson,New York,NY,Retail,PROD007,2
+2026-05-07 12:41:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-04-08 20:43:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-01-11 18:40:00,Charlie Brown,Chicago,IL,Retail,PROD001,2
+2026-03-27 16:33:00,Alice Johnson,New York,NY,Retail,PROD006,1
+2026-05-06 21:38:00,Evan Wright,Austin,TX,Retail,PROD004,3
+2026-02-12 17:41:00,George Clark,Seattle,WA,Corporate,PROD003,3
+2026-02-12 10:22:00,Bob Smith,San Francisco,CA,Corporate,PROD006,3
+2026-03-06 13:29:00,Bob Smith,San Francisco,CA,Corporate,PROD007,3
+2026-04-21 09:14:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-01-19 17:05:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-01-09 15:01:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-02-22 16:09:00,Alice Johnson,New York,NY,Retail,PROD004,1
+2026-03-01 20:52:00,Fiona Gallagher,Boston,MA,Retail,PROD007,1
+2026-01-14 21:02:00,Bob Smith,San Francisco,CA,Corporate,PROD007,2
+2026-03-18 14:24:00,George Clark,Seattle,WA,Corporate,PROD003,2
+2026-05-10 10:38:00,Charlie Brown,Chicago,IL,Retail,PROD003,2
+2026-03-17 09:07:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-01-13 10:54:00,George Clark,Seattle,WA,Corporate,PROD004,1
+2026-03-07 20:34:00,Evan Wright,Austin,TX,Retail,PROD001,1
+2026-05-12 17:38:00,Bob Smith,San Francisco,CA,Corporate,PROD004,1
+2026-03-29 17:05:00,Fiona Gallagher,Boston,MA,Retail,PROD001,2
+2026-04-22 21:07:00,Alice Johnson,New York,NY,Retail,PROD007,1
+2026-04-16 12:33:00,Charlie Brown,Chicago,IL,Retail,PROD007,3
+2026-03-30 13:23:00,Bob Smith,San Francisco,CA,Corporate,PROD003,1
+2026-03-06 18:35:00,George Clark,Seattle,WA,Corporate,PROD007,5
+2026-01-28 19:30:00,Evan Wright,Austin,TX,Retail,PROD007,1
+2026-01-11 21:38:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,1
+2026-04-25 11:29:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,1
+2026-04-22 09:22:00,Bob Smith,San Francisco,CA,Corporate,PROD007,1
+2026-03-08 09:00:00,Evan Wright,Austin,TX,Retail,PROD007,2
+2026-02-11 14:20:00,Bob Smith,San Francisco,CA,Corporate,PROD006,2
+2026-03-12 15:18:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-03-16 19:48:00,George Clark,Seattle,WA,Corporate,PROD004,1
+2026-04-01 12:33:00,Charlie Brown,Chicago,IL,Retail,PROD006,2
+2026-03-21 10:58:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,1
+2026-04-10 19:39:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,1
+2026-01-30 20:17:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-05-06 13:26:00,Evan Wright,Austin,TX,Retail,PROD002,1
+2026-04-27 19:46:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-01-17 18:15:00,George Clark,Seattle,WA,Corporate,PROD004,2
+2026-05-01 12:57:00,Fiona Gallagher,Boston,MA,Retail,PROD002,1
+2026-02-05 18:42:00,Bob Smith,San Francisco,CA,Corporate,PROD003,1
+2026-02-04 14:22:00,Alice Johnson,New York,NY,Retail,PROD002,3
+2026-02-17 12:09:00,Alice Johnson,New York,NY,Retail,PROD007,1
+2026-03-26 21:08:00,Diana Prince,Los Angeles,CA,Corporate,PROD003,1
+2026-02-06 16:22:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,1
+2026-02-27 10:13:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-04-05 14:09:00,Bob Smith,San Francisco,CA,Corporate,PROD005,1
+2026-01-16 17:23:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,2
+2026-05-06 15:26:00,Diana Prince,Los Angeles,CA,Corporate,PROD004,1
+2026-04-07 13:20:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-01-24 16:37:00,George Clark,Seattle,WA,Corporate,PROD005,2
+2026-01-06 14:01:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,1
+2026-01-16 21:26:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-02-18 11:48:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-02-19 14:02:00,George Clark,Seattle,WA,Corporate,PROD007,2
+2026-04-19 12:33:00,Charlie Brown,Chicago,IL,Retail,PROD006,1
+2026-04-28 13:17:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,1
+2026-02-06 16:27:00,Alice Johnson,New York,NY,Retail,PROD001,5
+2026-01-12 14:11:00,Bob Smith,San Francisco,CA,Corporate,PROD007,1
+2026-01-06 19:00:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-04-30 11:29:00,Evan Wright,Austin,TX,Retail,PROD007,1
+2026-01-03 16:33:00,Bob Smith,San Francisco,CA,Corporate,PROD004,1
+2026-02-11 17:20:00,Evan Wright,Austin,TX,Retail,PROD005,1
+2026-02-20 13:37:00,Charlie Brown,Chicago,IL,Retail,PROD007,3
+2026-02-15 14:04:00,George Clark,Seattle,WA,Corporate,PROD004,1
+2026-05-14 17:01:00,Evan Wright,Austin,TX,Retail,PROD002,1
+2026-05-08 12:29:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-04-01 18:08:00,George Clark,Seattle,WA,Corporate,PROD007,1
+2026-01-26 14:38:00,Fiona Gallagher,Boston,MA,Retail,PROD003,1
+2026-03-28 14:23:00,Alice Johnson,New York,NY,Retail,PROD001,2
+2026-05-16 15:15:00,Bob Smith,San Francisco,CA,Corporate,PROD002,2
+2026-05-02 15:32:00,Evan Wright,Austin,TX,Retail,PROD002,1
+2026-03-28 20:18:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-03-11 14:56:00,Alice Johnson,New York,NY,Retail,PROD005,2
+2026-03-12 10:11:00,Diana Prince,Los Angeles,CA,Corporate,PROD004,1
+2026-04-11 12:00:00,Alice Johnson,New York,NY,Retail,PROD004,2
+2026-02-27 21:44:00,Evan Wright,Austin,TX,Retail,PROD005,2
+2026-03-10 17:21:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-04-13 13:17:00,Fiona Gallagher,Boston,MA,Retail,PROD002,3
+2026-04-27 21:42:00,Bob Smith,San Francisco,CA,Corporate,PROD005,1
+2026-04-27 14:09:00,Charlie Brown,Chicago,IL,Retail,PROD004,1
+2026-03-10 11:34:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-05-14 13:57:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-05-16 17:00:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,2
+2026-04-27 12:54:00,George Clark,Seattle,WA,Corporate,PROD006,2
+2026-03-14 19:27:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,5
+2026-02-24 21:10:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,1
+2026-03-19 11:43:00,Alice Johnson,New York,NY,Retail,PROD001,1
+2026-02-04 18:18:00,Bob Smith,San Francisco,CA,Corporate,PROD002,1
+2026-05-05 21:08:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-01-12 17:46:00,Evan Wright,Austin,TX,Retail,PROD007,1
+2026-04-18 21:47:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,2
+2026-02-26 19:05:00,Fiona Gallagher,Boston,MA,Retail,PROD006,3
+2026-04-04 11:43:00,Fiona Gallagher,Boston,MA,Retail,PROD007,1
+2026-05-13 14:38:00,Fiona Gallagher,Boston,MA,Retail,PROD007,1
+2026-03-03 12:48:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,1
+2026-04-20 18:26:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-01-24 17:36:00,George Clark,Seattle,WA,Corporate,PROD006,3
+2026-04-17 13:54:00,Fiona Gallagher,Boston,MA,Retail,PROD003,5
+2026-02-05 11:58:00,Evan Wright,Austin,TX,Retail,PROD005,2
+2026-05-14 21:42:00,Fiona Gallagher,Boston,MA,Retail,PROD003,1
+2026-03-10 12:04:00,Alice Johnson,New York,NY,Retail,PROD004,1
+2026-01-16 16:49:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-02-28 19:01:00,Charlie Brown,Chicago,IL,Retail,PROD001,1
+2026-04-24 17:50:00,George Clark,Seattle,WA,Corporate,PROD006,2
+2026-02-26 16:25:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-03-07 12:12:00,Diana Prince,Los Angeles,CA,Corporate,PROD003,1
+2026-03-13 11:58:00,Fiona Gallagher,Boston,MA,Retail,PROD005,2
+2026-03-28 17:15:00,Alice Johnson,New York,NY,Retail,PROD001,1
+2026-02-12 12:37:00,Diana Prince,Los Angeles,CA,Corporate,PROD003,1
+2026-01-20 11:14:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,2
+2026-01-05 19:09:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-01-26 17:50:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-01-11 13:01:00,George Clark,Seattle,WA,Corporate,PROD003,1
+2026-01-21 20:21:00,Fiona Gallagher,Boston,MA,Retail,PROD004,2
+2026-01-06 19:07:00,Fiona Gallagher,Boston,MA,Retail,PROD004,1
+2026-05-12 18:33:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,1
+2026-02-25 12:59:00,Evan Wright,Austin,TX,Retail,PROD004,2
+2026-04-30 11:59:00,Fiona Gallagher,Boston,MA,Retail,PROD002,2
+2026-05-12 11:36:00,Evan Wright,Austin,TX,Retail,PROD006,1
+2026-02-13 17:45:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,1
+2026-01-30 13:16:00,Evan Wright,Austin,TX,Retail,PROD002,2
+2026-01-02 15:01:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-05-10 21:35:00,George Clark,Seattle,WA,Corporate,PROD004,1
+2026-02-22 14:43:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,1
+2026-02-18 15:08:00,Alice Johnson,New York,NY,Retail,PROD007,1
+2026-04-30 10:47:00,George Clark,Seattle,WA,Corporate,PROD001,1
+2026-01-10 19:37:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-04-01 11:31:00,Bob Smith,San Francisco,CA,Corporate,PROD006,2
+2026-02-22 15:13:00,Evan Wright,Austin,TX,Retail,PROD005,1
+2026-05-08 21:15:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-01-18 16:34:00,Fiona Gallagher,Boston,MA,Retail,PROD006,1
+2026-03-09 09:37:00,Charlie Brown,Chicago,IL,Retail,PROD006,1
+2026-02-11 21:31:00,Alice Johnson,New York,NY,Retail,PROD007,2
+2026-04-12 18:29:00,Alice Johnson,New York,NY,Retail,PROD007,2
+2026-03-28 13:41:00,Alice Johnson,New York,NY,Retail,PROD004,2
+2026-01-13 18:40:00,Alice Johnson,New York,NY,Retail,PROD002,1
+2026-01-13 11:32:00,Bob Smith,San Francisco,CA,Corporate,PROD005,1
+2026-03-04 10:29:00,George Clark,Seattle,WA,Corporate,PROD006,2
+2026-01-13 16:57:00,Alice Johnson,New York,NY,Retail,PROD005,1
+2026-03-15 17:30:00,Fiona Gallagher,Boston,MA,Retail,PROD001,1
+2026-04-21 21:54:00,Evan Wright,Austin,TX,Retail,PROD003,1
+2026-03-31 14:41:00,Fiona Gallagher,Boston,MA,Retail,PROD001,1
+2026-05-13 12:28:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,2
+2026-01-03 16:22:00,George Clark,Seattle,WA,Corporate,PROD004,2
+2026-01-18 14:11:00,Bob Smith,San Francisco,CA,Corporate,PROD004,3
+2026-02-01 15:41:00,Charlie Brown,Chicago,IL,Retail,PROD001,3
+2026-03-05 14:38:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-04-19 13:14:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-02-11 12:27:00,Bob Smith,San Francisco,CA,Corporate,PROD006,1
+2026-04-25 16:37:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,1
+2026-03-15 13:01:00,George Clark,Seattle,WA,Corporate,PROD004,1
+2026-05-05 13:05:00,Fiona Gallagher,Boston,MA,Retail,PROD006,3
+2026-03-02 16:24:00,Alice Johnson,New York,NY,Retail,PROD001,1
+2026-01-13 10:46:00,Bob Smith,San Francisco,CA,Corporate,PROD005,2
+2026-03-06 13:39:00,Diana Prince,Los Angeles,CA,Corporate,PROD006,1
+2026-01-23 21:32:00,Bob Smith,San Francisco,CA,Corporate,PROD005,1
+2026-02-02 18:01:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-02-04 16:16:00,Evan Wright,Austin,TX,Retail,PROD005,1
+2026-02-23 18:50:00,Evan Wright,Austin,TX,Retail,PROD002,1
+2026-01-25 12:56:00,Alice Johnson,New York,NY,Retail,PROD003,1
+2026-03-08 19:21:00,Diana Prince,Los Angeles,CA,Corporate,PROD007,2
+2026-01-10 10:57:00,Alice Johnson,New York,NY,Retail,PROD007,1
+2026-01-25 16:10:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,1
+2026-05-04 10:13:00,Bob Smith,San Francisco,CA,Corporate,PROD007,2
+2026-04-17 21:55:00,Fiona Gallagher,Boston,MA,Retail,PROD006,1
+2026-02-05 21:20:00,Bob Smith,San Francisco,CA,Corporate,PROD007,1
+2026-03-24 15:21:00,Fiona Gallagher,Boston,MA,Retail,PROD006,1
+2026-05-03 12:17:00,Diana Prince,Los Angeles,CA,Corporate,PROD001,1
+2026-03-26 12:19:00,Bob Smith,San Francisco,CA,Corporate,PROD002,1
+2026-03-27 18:56:00,Bob Smith,San Francisco,CA,Corporate,PROD007,1
+2026-02-13 19:33:00,Bob Smith,San Francisco,CA,Corporate,PROD005,5
+2026-04-22 17:47:00,Diana Prince,Los Angeles,CA,Corporate,PROD004,1
+2026-03-20 10:20:00,Bob Smith,San Francisco,CA,Corporate,PROD007,1
+2026-04-28 14:33:00,Fiona Gallagher,Boston,MA,Retail,PROD003,5
+2026-04-11 13:59:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-05-16 12:13:00,Alice Johnson,New York,NY,Retail,PROD006,2
+2026-04-19 14:52:00,George Clark,Seattle,WA,Corporate,PROD005,1
+2026-03-07 20:03:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-04-11 18:31:00,Fiona Gallagher,Boston,MA,Retail,PROD001,1
+2026-03-11 19:16:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-04-28 11:22:00,Fiona Gallagher,Boston,MA,Retail,PROD002,1
+2026-02-06 09:21:00,Bob Smith,San Francisco,CA,Corporate,PROD003,1
+2026-02-05 14:58:00,Bob Smith,San Francisco,CA,Corporate,PROD003,1
+2026-02-22 21:34:00,Diana Prince,Los Angeles,CA,Corporate,PROD005,1
+2026-05-01 09:40:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-03-11 11:54:00,Bob Smith,San Francisco,CA,Corporate,PROD004,2
+2026-01-15 17:22:00,George Clark,Seattle,WA,Corporate,PROD006,1
+2026-05-11 21:29:00,Diana Prince,Los Angeles,CA,Corporate,PROD002,1
+2026-01-20 13:35:00,George Clark,Seattle,WA,Corporate,PROD002,1
+2026-05-10 15:14:00,George Clark,Seattle,WA,Corporate,PROD007,1
+2026-03-05 16:10:00,Charlie Brown,Chicago,IL,Retail,PROD004,1
+2026-05-16 10:50:00,Evan Wright,Austin,TX,Retail,PROD004,2
+2026-04-28 20:14:00,Evan Wright,Austin,TX,Retail,PROD002,1
+2026-04-21 11:29:00,Fiona Gallagher,Boston,MA,Retail,PROD002,1
+2026-01-07 20:58:00,Fiona Gallagher,Boston,MA,Retail,PROD005,2
+2026-01-07 15:38:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-04-24 09:00:00,Alice Johnson,New York,NY,Retail,PROD005,1
+2026-03-18 09:41:00,Alice Johnson,New York,NY,Retail,PROD007,2
+2026-02-14 15:45:00,Bob Smith,San Francisco,CA,Corporate,PROD001,1
+2026-04-22 10:02:00,Evan Wright,Austin,TX,Retail,PROD003,1
+2026-05-15 11:58:00,Fiona Gallagher,Boston,MA,Retail,PROD006,1
+2026-04-27 09:56:00,George Clark,Seattle,WA,Corporate,PROD004,2
+2026-01-05 20:18:00,Fiona Gallagher,Boston,MA,Retail,PROD005,2
+2026-04-05 12:08:00,Evan Wright,Austin,TX,Retail,PROD001,1
+2026-05-15 21:12:00,Bob Smith,San Francisco,CA,Corporate,PROD001,3
+2026-04-29 11:20:00,Alice Johnson,New York,NY,Retail,PROD003,1
+2026-01-28 14:46:00,Bob Smith,San Francisco,CA,Corporate,PROD005,1
+2026-04-25 19:08:00,George Clark,Seattle,WA,Corporate,PROD002,1
+2026-01-23 21:18:00,Bob Smith,San Francisco,CA,Corporate,PROD006,1
+2026-04-13 17:26:00,Evan Wright,Austin,TX,Retail,PROD004,1
+2026-05-05 09:42:00,Alice Johnson,New York,NY,Retail,PROD006,2
+2026-02-20 11:02:00,Alice Johnson,New York,NY,Retail,PROD004,5
+2026-02-05 18:58:00,George Clark,Seattle,WA,Corporate,PROD002,1
+2026-02-26 19:44:00,George Clark,Seattle,WA,Corporate,PROD003,1
+2026-05-16 18:25:00,George Clark,Seattle,WA,Corporate,PROD006,2
+2026-01-03 19:22:00,Fiona Gallagher,Boston,MA,Retail,PROD002,1
+2026-05-12 09:01:00,Charlie Brown,Chicago,IL,Retail,PROD002,1
+2026-03-21 11:11:00,Evan Wright,Austin,TX,Retail,PROD004,2
+2026-01-31 16:15:00,George Clark,Seattle,WA,Corporate,PROD005,2
+2026-03-27 10:42:00,Alice Johnson,New York,NY,Retail,PROD004,2
+2026-04-20 12:26:00,Charlie Brown,Chicago,IL,Retail,PROD005,1
+2026-01-30 16:11:00,Fiona Gallagher,Boston,MA,Retail,PROD005,1
+2026-01-02 10:02:00,Charlie Brown,Chicago,IL,Retail,PROD002,3
+2026-02-03 11:24:00,Charlie Brown,Chicago,IL,Retail,PROD003,1
+2026-05-11 14:43:00,Charlie Brown,Chicago,IL,Retail,PROD007,1
+2026-04-20 09:13:00,Fiona Gallagher,Boston,MA,Retail,PROD001,3
+2026-03-12 21:01:00,Bob Smith,San Francisco,CA,Corporate,PROD003,1
+2026-03-02 21:08:00,Charlie Brown,Chicago,IL,Retail,PROD004,1
+2026-04-17 10:57:00,Evan Wright,Austin,TX,Retail,PROD005,1

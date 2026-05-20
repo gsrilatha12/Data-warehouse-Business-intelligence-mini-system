@@ -1,0 +1,46 @@
+{
+    "catalog": [
+        {
+            "sku": "PROD001",
+            "name": "M3 MacBook Pro",
+            "category": "Electronics",
+            "price": 1999.0
+        },
+        {
+            "sku": "PROD002",
+            "name": "UltraWide 34 Inch Monitor",
+            "category": "Electronics",
+            "price": 450.0
+        },
+        {
+            "sku": "PROD003",
+            "name": "Ergonomic Mechanical Keyboard",
+            "category": "Accessories",
+            "price": 120.0
+        },
+        {
+            "sku": "PROD004",
+            "name": "Wireless Noise-Canceling Headphones",
+            "category": "Electronics",
+            "price": 350.0
+        },
+        {
+            "sku": "PROD005",
+            "name": "Premium Leather Office Chair",
+            "category": "Furniture",
+            "price": 299.0
+        },
+        {
+            "sku": "PROD006",
+            "name": "Standing Desk (Motorized)",
+            "category": "Furniture",
+            "price": 499.0
+        },
+        {
+            "sku": "PROD007",
+            "name": "USB-C Multi-Port Hub",
+            "category": "Accessories",
+            "price": 59.0
+        }
+    ]
+}
